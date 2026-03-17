@@ -50,37 +50,7 @@ Example:
 
 ## Configuration
 
-Create a .env file in the root directory: (also see env.example file)
-
-```
-# --- DATA ROOT ---
-DATA_ROOT=~/.infra-data
-
-# --- VAULTWARDEN ---
-VAULTWARDEN_PORT=8080
-
-# --- GITEA ---
-GITEA_HTTP_PORT=3000
-GITEA_SSH_PORT=2222
-
-# --- WIKIJS ---
-WIKIJS_PORT=3001
-
-# --- POSTGRES CONFIG ---
-POSTGRES_PORT=5432
-POSTGRES_HOST=postgres # This is the Docker service name, Works because everything is in the same compose network
-POSTGRES_USER=wikijs
-POSTGRES_PASSWORD=wikijs
-POSTGRES_DB=wikijs
-
-# --- ADMINER ---
-ADMINER_PORT=8081
-
-# --- PIHOLE CONFIG ---
-PIHOLE_HTTP_PORT=8082
-PIHOLE_WEBPASSWORD=change-this-now
-TZ=Asia/Manila
-```
+Create a .env file in the root directory or copy the env.example file
 
 ## Usage
 
