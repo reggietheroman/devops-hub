@@ -73,7 +73,7 @@ services:
     restart: always
     environment:
       TZ: ${TZ}
-      WEBPASSWORD: ${PIHOLE_WEBPASSWORD}
+      FTLCONF_webserver_api_password: ${PIHOLE_WEBPASSWORD}
     volumes:
       - ${DATA_ROOT}/pihole/etc-pihole:/etc/pihole
       - ${DATA_ROOT}/pihole/etc-dnsmasq.d:/etc/dnsmasq.d
