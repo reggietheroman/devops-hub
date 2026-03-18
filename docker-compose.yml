@@ -5,6 +5,10 @@ services:
   vaultwarden:
     image: vaultwarden/server:latest
     restart: always
+    environment:
+      ADMIN_TOKEN: "${VAULTWARDEN_ADMIN_TOKEN}"
+      SIGNUPS_ALLOWED: "${VAULTWARDEN_SIGNUPS_ALLOWED}"
+      ADMIN_TOKEN_ALLOWED_IPS: "${VAULTWARDEN_ADMIN_TOKEN_ALLOWED_IPS}"
     volumes:
       - ${DATA_ROOT}/vaultwarden:/data
     ports:
