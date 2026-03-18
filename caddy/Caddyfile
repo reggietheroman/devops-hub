@@ -1,4 +1,23 @@
-:80 {
-    respond "Caddy is running"
+{
+    local_certs
 }
 
+vault.home.arpa {
+    reverse_proxy 192.168.254.113:8080
+}
+
+adminer.home.arpa {
+    reverse_proxy 192.168.254.113:8081
+}
+
+pihole.home.arpa {
+    reverse_proxy 192.168.254.113:8082
+}
+
+gitea.home.arpa {
+    reverse_proxy 192.168.254.113:3000
+}
+
+wiki.home.arpa {
+    reverse_proxy 192.168.254.113:3001
+}
